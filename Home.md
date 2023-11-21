@@ -23,18 +23,20 @@
 10. **Automatização do Processo:** Implemente automações usando scripts Python para atualizar automaticamente o blog quando novas postagens forem adicionadas (Opcional).
 
 
-A. **Arquivo – Requirements.txt:**
-Utilizado para armazenar as informações ralativas as dependências necessárias para a instalação de um determinado módulo. Nesse projeto foi necessáro a instalação de 3 módulos: Flask, Markdown2 e Frozen-Flask. Para a instalação desses módulos pode-se utilizar os seguintes comandos:
+**Arquivo – Requirements.txt:**
+Utilizado para armazenar as informações ralativas as dependências necessárias para a instalação de um determinado módulo. Nesse projeto foi necessário a instalação de 3 módulos: Flask, Markdown2 e Frozen-Flask. Para a instalação desses módulos pode-se utilizar os seguintes comandos:
 
 `pip install Flask`
+
 `pip install markdown2`
+
 `pip install Frozen-Flask`
 
-Após a instalação desses módulos as dependências podem ser armazenadas no arquivo requirements.txt utilizando o seguinte comando:
+Após a instalação desses módulos as dependências podem ser armazenadas no arquivo "requirements.txt" utilizando o seguinte comando:
 
 `pip freeze > requirements.txt`
 
-Deste modo, pode-se fazer a mesma instalação futuramente dos 3 módulos apenas usando o arquivo requirements.txt. Isso é muito útil para criar o processo de deploy. O comando para a instalação por meio do arquivo requirements.txt é o seguinte:
+Deste modo, pode-se fazer a mesma instalação futuramente dos 3 módulos apenas usando o arquivo "requirements.txt". Isso é muito útil para criar o processo de deploy. O comando para a instalação por meio do arquivo "requirements.txt" é o seguinte:
 
 `pip install -r requirements.txt`
   
