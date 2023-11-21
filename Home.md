@@ -42,18 +42,30 @@ Deste modo, pode-se fazer a mesma instalação futuramente dos 3 módulos apenas
   
 O arquivo "requirements.txt" do projeto ficou da seguinte forma:
 
-`blinker==1.7.0 #Flask
-click==8.1.7 #Flask
-colorama==0.4.6 #Flask
-flask==3.0.0 #Flask
-frozen-flask==1.0.1 #Frozen-Flask
-importlib-metadata==6.8.0 #Flask
-itsdangerous==2.1.2 #Flask
-Jinja2==3.1.2 #Flask
-markdown2==2.4.10 #Markdown2
-MarkupSafe==2.1.3 #Flask
-werkzeug==3.0.1 #Flask
-zipp==3.17.0 #Flask`
+`blinker==1.7.0 #Flask`
+
+`click==8.1.7 #Flask`
+
+`colorama==0.4.6 #Flask`
+
+`flask==3.0.0 #Flask`
+
+`frozen-flask==1.0.1 #Frozen-Flask`
+
+`importlib-metadata==6.8.0 #Flask`
+
+`itsdangerous==2.1.2 #Flask`
+
+`Jinja2==3.1.2 #Flask`
+
+`markdown2==2.4.10 #Markdown2`
+
+`MarkupSafe==2.1.3 #Flask`
+
+`werkzeug==3.0.1 #Flask`
+
+`zipp==3.17.0 #Flask`
+
 
 
 
