@@ -22,6 +22,7 @@
 
 10. **Automatização do Processo:** Implemente automações usando scripts Python para atualizar automaticamente o blog quando novas postagens forem adicionadas (Opcional).
 
+***
 
 **Arquivo – Requirements.txt:**
 Utilizado para armazenar as informações ralativas as dependências necessárias para a instalação de um determinado módulo. Nesse projeto foi necessário a instalação de 3 módulos: Flask, Markdown2 e Frozen-Flask. Para a instalação desses módulos pode-se utilizar os seguintes comandos:
@@ -66,7 +67,7 @@ O arquivo "requirements.txt" do projeto ficou da seguinte forma:
 
 `zipp==3.17.0 #Flask`
 
-
+***
 
 
 
