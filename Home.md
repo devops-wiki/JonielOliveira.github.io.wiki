@@ -1,6 +1,6 @@
 # Bem-vindo(a) ao JonielOliveira.github.io wiki!
 
-## Passo / Requisitos do Projeto:
+## Passos / Requisitos do Projeto:
 
 1. **Configuração do Repositório:** Crie um novo repositório no GitHub para o seu Wiki e clone-o para o seu ambiente de desenvolvimento local.
 
@@ -11,7 +11,15 @@ O repositório criado para este projeto é o: [Repositório](https://github.com/
 * [Luiz Gabriel](https://github.com/Wornax)
 * [Rodrigo Xavier](https://github.com/rxaviersantos)
 
+***
+
 2. **Estrutura Básica:** Configure a estrutura básica do projeto, incluindo a pasta de templates e recursos estáticos.
+
+A estrutura básica aplicada ao projeto está apresentada na imagem abaixo:
+
+![GitFlow](https://miro.medium.com/v2/resize:fit:1400/1*9yJY7fyscWFUVRqnx0BM6A.png)
+
+***
 
 3. **Criação de Postagens:** Crie um arquivo JSON para armazenar as informações gerais como titulo, descrição e autor.
 
