@@ -17,7 +17,7 @@ O repositório criado para este projeto é o: [Repositório](https://github.com/
 
 A estrutura básica aplicada ao projeto está apresentada na imagem abaixo:
 
-![GitFlow](https://miro.medium.com/v2/resize:fit:1400/1*9yJY7fyscWFUVRqnx0BM6A.png)
+![Estrutura do Projeto](https://github.com/JonielOliveira/JonielOliveira.github.io/blob/develop/wiki/Estrutura_do_Projeto.png)
 
 ***
 
